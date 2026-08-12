@@ -15,10 +15,12 @@
         <main>
             <img src="Post.png"
             alt="MC Kevin aparece em destaque no centro da imagem, sorrindo e segurando um microfone com a mão direita. Ele veste uma camiseta preta, correntes prateadas no pescoço, anéis, relógio e exibe suas marcantes tatuagens nos braços, pescoço e rosto."
-        <div>
+        </div>
           <h2>Meu primeiro post</h2>
             <p class="autor">Por: Lorena</p>
             <p>Meu primeiro post sobre Como Tudo Começou</p>
+            <button>🤟<span>0</span></button>
+            <button>👎</button><span>0</span>
        </div>
 
         </main>
@@ -26,5 +28,24 @@
             <p> Por Loh</p>
         </footer>
 </body>
+
+<script>
+    const botoes = document.querySelectorAll("button")
+    botoes.forEach = function(botao){
+        let curtiu = falso; 
+        botao.addEventlistener("click", botaoClicado);
+        function botaoClicado (){
+            let texto = botao.querySelector("span");
+            texto.textContent++;
+            curtiu = true;
+
+        }    
+         else{
+          texto.textCotent--;
+          curtiu = false;
+        }
+    }   
+   
+</script>
 
 </html>
